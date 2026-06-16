@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .top-menu {
+            
+        }
+        .top-menu img { width: 24px;}
+        .profile-popup {
+            background-color:#f3f3f3;
+            width:300px;height:200px;
+            border:1px solid rgba(0,0,0,0.5);
+            border-radius:20px;
+            box-shadow:0 0 20px rgba(0,0,0,0.1);
+            padding:20px;
+            display:none;
+            position:absolute;
+            right:20px;
+            top:20px;
+        }
+    </style>
+</head>
+<body>
+    <ul class="top-menu">
+        <li>
+            <a href= "https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox">
+                Gmail
+            </a>
+        </li>
+        <li>
+            <a href="https://www.google.com/imghp?hl=en&tab=ri&authuser=0&ogbl">
+                Images
+            </a>
+        </li>
+        <li>
+            <a href="https://labs.google.com/search?source=ntp&authuser=0">
+                <img src="./images/flask-solid-full.svg" alt="search labs">
+            </a>
+        </li>
+        <li>
+            <a href="#" role="button">
+                <img src="./images/bars-solid-full.svg" alt="all menu">
+            </a>
+        </li>
+        <li>
+            <a href="#" role="button" id="profile-button">
+               <img src="./images/profile.png" alt="my profile">
+            </a>
+
+            <div class="profile-popup">
+                profile
+                <button type="button" id="close-button">X</button>
+            </div>
+        </li>
+    </ul>  
+    <script>
+        const btn = document.getElementById('profile-button')
+        const box = document.querySelector('.profile-popup')
+        const close = document.getElementById('close-button')
+        btn.addEventListener('click', () => {
+            box.style.display = 'block'
+        })
+
+        close.addEventListener('click', () => {
+            box.style.display = 'none'
+        })
+    </script>
+
+</body>
+</html>

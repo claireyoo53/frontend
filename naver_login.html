@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Naver</h1>
+    <select name="Language" id="">
+      <option>English</option>
+      <option>Korean</option>
+    </select>
+
+    <select>
+      <option>1920</option>
+      <option>1920</option>
+      <option>1920</option>
+      <option>1920</option>
+      <option>1920</option>
+      <option>1920</option>
+      <option selected>2000</option>
+      <option>1920</option>
+      <option>1920</option>
+      <option>1920</option>
+      <option>1920</option>
+      <option>1920</option>
+      <option>1920</option>
+      <option>2026</option>
+    </select>
+
+    <form action="">
+      <fieldset>
+        <legend>ID/Phone Number</legend>
+        <input
+          type="text"
+          placeholder="ID or Phone number"
+          id="userId"
+          required
+        />
+        <label for="userId">ID or Phone Number</label>
+        <input type="password" id="userPw" required />
+        <label for="userPw">Password</label>
+        <input type="checkbox" id="logged-in" />
+        <label for="logged-in">Stay Signed In</label>
+
+        <button type="sumbit">Sign In</button>
+      </fieldset>
+    </form>
+    <p>Make it Safer</p>
+    <button type="button">Sign in with a passkey</button>
+
+    find <a href="./naver_find_id.html">ID</a> or
+    <a
+      href="https://nid.naver.com/account/find-id/profile?session=cb3ccf2d-e38d-4b17-9b0f-132608e05f06&lang=en_US"
+      >PW</a
+    >
+
+    <a href="https://nid.naver.com/user2/join/agree?lang=en_US&realname=N"
+      >Sign Up</a
+    >
+
+    <ul>
+      <li>
+        <a
+          href="https://appleid.apple.com/auth/authorize?client_id=com.navercorp.applelogin&redirect_uri=https%3A%2F%2Fnid.naver.com%2Flogin%2FcallbackApple&response_type=code&response_mode=form_post&scope=name+email&state=w_5130268484"
+        >
+          apple
+        </a>
+      </li>
+      <li>
+        <a href="#"> Google </a>
+      </li>
+      <li>
+        <a href="#"> Line </a>
+      </li>
+    </ul>
+
+    <p>Naver Copyright&copy;</p>
+
+    <input type="text" id="test" />
+
+    <script>
+      const userId = "ghost";
+      const userPw = "1234";
+
+      const inputId = document.getElementById("userId");
+      const inputPw = document.getElementById("userPw");
+
+      inputId.addEventListener("keydown", (e) => {
+        let inputText = e.target.value;
+        if (inputText !== userId) {
+          console.log("error");
+        } else {
+          console.log("logged in");
+          inputId.style.backgroundColor = "green";
+        }
+      });
+    </script>
+  </body>
+</html>

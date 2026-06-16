@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- <form id="my-form">
+      <label for="request_memo">memo</label>
+      <textarea id="request_memo" placeholder="input memo"></textarea>
+      <button type="submit">Send</button>
+    </form> -->
+
+    <textarea id="request_memo" placeholder="input memo"></textarea>
+    <button type="button" id="btn">Send</button>
+
+    <select id="my_color">
+      <option>gold</option>
+      <option>violet</option>
+      <option>tomato</option>
+    </select>
+
+    <select>
+      <option value="0">3</option>
+      <option value="1">5</option>
+      <option value="0">2</option>
+      <option value="0">7</option>
+    </select>
+    <input type="color" />
+    <button type="button" id="btn2">change Color</button>
+
+    <script>
+      const memo = document.getElementById("request_memo");
+      const btn = document.getElementById("btn");
+
+      btn.addEventListener("click", () => {
+        console.log(memo.value);
+      });
+
+      const select = document.getElementById("my_color");
+      const btn2 = document.getElementById("btn2");
+      const body = document.body;
+
+      select.addEventListener("change", (e) => {
+        body.style.backgroundColor = e.target.value;
+      });
+
+      btn2.addEventListener("click", () => {
+        body.style.backgroundColor = select.value;
+      });
+    </script>
+  </body>
+</html>

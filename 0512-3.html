@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color:#f3f3f3;
+        }
+        main {
+            display:flex;
+            gap:24px;
+            width:600px;
+            border:1px solid red;
+            margin:0 auto;
+        }
+ 
+        .left-container, .right-container { 
+            background-color: #fff;
+            border:1px solid #d8d8d8;
+            border-radius:20px;
+            padding:20px;
+        } 
+
+        .left-container {
+            flex-grow:1;
+        } 
+
+        .right-container {
+            flex-basis:200px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Naver Logo</h1>
+        <nav>
+            <ul>
+               <li><a href="#">Mail</a></li>
+               <li><a href="#">Cafe</a></li>
+               <li><a href="#">Blog</a></li>
+               <li><a href="#">Store</a></li>
+               <li><a href="#">News</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="left-container">
+
+            <section>
+                <header>
+                    <h2>News</h2>
+                    <ul>
+                        <li><a href="#">News stand</a></li>
+                        <li><a href="#">Entertainment</a></li>
+                        <li><a href="#">Game</a></li>
+                    </ul>
+                </header>
+                <div class="tab-contents-container">
+                    <ul class="new-stand-list">
+                       <li>
+                           <img src="" alt="">
+                           <a href="#">KBS</a>
+                           <strong>title</strong>
+                           <p>new article...</p>
+                           <span>2026.06.12 11:49</span>
+                       </li>
+                   </ul>
+                    <ul class="enter-list">
+                       <li>
+                           <img src="" alt="">
+                           <a href="#">KBS</a>
+                           <strong>title</strong>
+                           <p>new article...</p>
+                           <span>2026.06.12 11:49</span>
+                       </li>
+                   </ul>
+                </div>
+    
+            </section>
+    
+            <section>
+                <h2>Shopping</h2>
+            </section>
+    
+            <section>
+                <h2>Blog</h2>
+            </section>
+        </div>
+        <div class="right-container">
+
+            <section>
+                <h2>login</h2>
+            </section>
+    
+            <aside>
+                trasium...
+            </aside>
+    
+            <section>
+                <h2>weather</h2>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <h3>Partners</h3>
+        <ul>
+            <li><a href="#">Impact</a></li> 
+            <li><a href="#">Impact</a></li> 
+            <li><a href="#">Impact</a></li> 
+            <li><a href="#">Impact</a></li> 
+            <li><a href="#">Impact</a></li> 
+            <li><a href="#">Impact</a></li> 
+            <li><a href="#">Impact</a></li> 
+        
+        </ul>
+        <h3>Developers</h3>
+
+    </footer>
+    
+</body>
+</html>

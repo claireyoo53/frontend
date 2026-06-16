@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="naversignup.css">
+</head>
+<body>
+    <!--
+    3 form sections
+    1 checkbox section
+    1 submit button
+    -->
+
+    <a href="https://www.naver.com/">
+        <img src="Naver_Logotype copy.svg.png" alt="naver logo">
+    </a> 
+       
+
+    <form action="">
+        <div class="section_one">
+            <input type="text" placeholder="ID" required>
+            <input type="password" placeholder="Password" required>
+            <input type="email" placeholder="[Optional] Email (for identification)">
+        </div>
+<br>
+        <div class="section_two">
+            <input type="text" placeholder="Name" required>
+            <input type="text" placeholder="YYYY.MM.DD" required>
+            <input type="radio" name="gender" id="gender_male" required>
+            <label for="gender_male">Male</label>
+            <input type="radio" name="gender" id="gender_female" required>
+            <label for="gender_female">Female</label>
+            <input type="radio" name="gender" id="gender_other" required>
+            <label for="gender_other">Other</label>
+        </div>
+<br>
+        <div class="section_three">
+            <select name="country_code" id="">
+                <option>Jamaica +1 876</option>
+                <option>Japan +81</option>
+                <option>Jordan +962</option>
+                <option>Kenya +254</option>
+                <option>Kiribati +686</option>
+                <option selected>Korea (Rep. of) +82</option>
+                <option>Kuwait +965</option>
+                <option>Kyrgyzstan +996</option>
+                <option>Lao P.D.R +856</option>
+                <option>Latvia +371</option>
+                <option>Lebanon +961</option>
+                </select>
+            <input type="tel" placeholder="Enter Phone Number" required>
+        </div>
+        
+            <button type="submit">Send Code</button> 
+
+    </form>
+    
+
+</body>
+</html>

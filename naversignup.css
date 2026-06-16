@@ -1,0 +1,18 @@
+
+body{
+    background-color: #39393C;
+    font-family: Arial, Helvetica, sans-serif;
+}
+a img{
+    max-width: 100px;
+}
+button{
+    background-color: #08C659;
+    border-radius: 10px;
+    border-color: none;
+    width: 400px;
+    height: 40px;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+}
